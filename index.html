@@ -1,0 +1,80 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+</head>
+<body>
+  <h2>Simple Calculator</h2>
+
+  <script>
+    // 1️⃣ user se numbers input lo
+    let num1 = parseFloat(prompt("Enter first number:"));
+    let num2 = parseFloat(prompt("Enter second number:"));
+
+    // 2️⃣ user se operator input lo
+    let operator = prompt("Enter operator (+, -, *, /):");
+
+    let result; // empty variable result ke liye
+
+    // 3️⃣ operator ke hisaab se calculation karo
+    if (operator === "+") {
+      result = num1 + num2;
+    } else if (operator === "-") {
+      result = num1 - num2;
+    } else if (operator === "*") {
+      result = num1 * num2;
+    } else if (operator === "/") {
+      result = num1 / num2;
+    } else {
+      result = "Invalid operator!";
+    }
+
+    // 4️⃣ result show karo
+    alert("Result: " + result);
+    console.log("Result: " + result);
+  </script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1 = prompt("enter first number");
+        let num2 = prompt("enter secound number");
+
+        let operator= prompt("Enter a operator (+,-,*,/)");
+
+        if (operator ==="+") {
+            result=num1 + num2
+        }
+        else if(operator === "-") {
+           result= num1 - num2
+        }
+        else if(operator === "*") {
+            result=num1 * num2
+
+        }
+        else if(operator === "/") {
+            result=num1 / num2
+        }
+       else {
+      result = "Invalid operator!";
+    }
+
+
+         alert("result" +result);
+         console.log("result" +result);
+
+
+
+            </script>
+</body>
+</html>
